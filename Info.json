@@ -1,0 +1,10 @@
+{
+  "name": "HoldToBoost",
+  "identifier": "io.yourname.holdtoboost",
+  "version": "1.0.0",
+  "author": { "name": "Jingyu Pan" },
+  "entry": "main.js",
+  "description": "Hold a key (Tab) to boost playback speed; release to restore the previous speed.",
+  "ghRepo": "panjingyu/holdtoboost",
+  "ghVersion": 1
+}
